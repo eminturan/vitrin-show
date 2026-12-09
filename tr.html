@@ -61,8 +61,8 @@
         </a>
 
         <div class="hidden items-center justify-end gap-1 lg:flex">
-                            <a class="masthead-action" href="tr/cart.html">Giriş Yap</a>
-                <a class="masthead-action masthead-action--cta" href="tr/cart.html">Kayıt Ol</a>
+                            <a class="masthead-action" href="tr/giris.html">Giriş Yap</a>
+                <a class="masthead-action masthead-action--cta" href="tr/giris.html">Kayıt Ol</a>
                     </div>
 
         <button type="button" class="round-btn justify-self-end lg:hidden" @click="drawer = true" aria-label="Menüyü aç" data-drawer-open>
@@ -96,7 +96,7 @@
     </div>
     <div class="px-6 pb-10 pt-6">
         
-        <a class="btn-outline mb-6 w-full" href="tr/cart.html">Giriş Yap</a>
+        <a class="btn-outline mb-6 w-full" href="tr/giris.html">Giriş Yap</a>
         <ul class="drawer-list">
                                         <li x-data="{ open: false }">
                     <button type="button" @click="open = !open" :aria-expanded="open">
@@ -137,7 +137,7 @@
         class="slides"
         x-data="{
             i: 0,
-            count: 3,
+            count: 7,
             timer: null,
             left: 6000,
             since: 0,
@@ -153,36 +153,48 @@
         aria-roledescription="carousel"
     >
         <div x-ref="track" @scroll.debounce.100ms="sync()" class="slides-track">
-                            <article class="slide" aria-label="1 / 3">
+                            <article class="slide" aria-label="1 / 7">
                     
-                    <picture class="slide-media">
-                                                <img src="katalog/sliderbg/sliderItemImage/slider-01-6ae1f8bde6629.webp" alt="" >
+                    <a href="tr/dugun-albumu/new-line-collection.html" class="block"  aria-label="1. görsel" >                    <picture class="slide-media">
+                                                <img src="katalog/sliderbg/sliderItemImage/slider-01-6b193b325eb04.webp" alt="" >
                     </picture>
-                                            <div class="slide-caption slide-caption--end">
-                            <p class="slide-count">01 <span aria-hidden="true">—</span> 03</p>
-                                                                                        <p class="slide-statement">Anılarınızı premium albüm kalitesiyle etkileyici bir sunuma dönüştürün.</p>
-                                                    </div>
-                                    </article>
-                            <article class="slide" aria-label="2 / 3">
+                    </a>                                    </article>
+                            <article class="slide" aria-label="2 / 7">
                     
-                    <picture class="slide-media">
-                                                <img src="katalog/sliderbg/sliderItemImage/slider-02-6ae1f8ca3a291.webp" alt=""  loading="lazy" >
+                    <a href="tr/dugun-albumu/standart-seri.html" class="block"  aria-label="2. görsel" >                    <picture class="slide-media">
+                                                <img src="katalog/sliderbg/sliderItemImage/slider-02-6b193b32605a1.webp" alt=""  loading="lazy" >
                     </picture>
-                                            <div class="slide-caption slide-caption--end">
-                            <p class="slide-count">02 <span aria-hidden="true">—</span> 03</p>
-                                                                                        <p class="slide-statement">Zarif detaylar, profesyonel baskı kalitesi ve hızlı üretim bir arada.</p>
-                                                    </div>
-                                    </article>
-                            <article class="slide" aria-label="3 / 3">
+                    </a>                                    </article>
+                            <article class="slide" aria-label="3 / 7">
                     
-                    <picture class="slide-media">
-                                                <img src="katalog/sliderbg/sliderItemImage/slider-03-6ae1f8d6f2579.webp" alt=""  loading="lazy" >
+                    <a href="tr/dugun-albumu/standart-seri.html" class="block"  aria-label="3. görsel" >                    <picture class="slide-media">
+                                                <img src="katalog/sliderbg/sliderItemImage/slider-03-6b193b3261fce.webp" alt=""  loading="lazy" >
                     </picture>
-                                            <div class="slide-caption slide-caption--end">
-                            <p class="slide-count">03 <span aria-hidden="true">—</span> 03</p>
-                                                                                        <p class="slide-statement">Canlı renkler ve uzun ömürlü baskı ile her kareye değer katın.</p>
-                                                    </div>
-                                    </article>
+                    </a>                                    </article>
+                            <article class="slide" aria-label="4 / 7">
+                    
+                    <a href="tr/dugun-albumu/standart-seri.html" class="block"  aria-label="4. görsel" >                    <picture class="slide-media">
+                                                <img src="katalog/sliderbg/sliderItemImage/slider-04-6b193b326383e.webp" alt=""  loading="lazy" >
+                    </picture>
+                    </a>                                    </article>
+                            <article class="slide" aria-label="5 / 7">
+                    
+                    <a href="tr/dugun-albumu/standart-seri.html" class="block"  aria-label="5. görsel" >                    <picture class="slide-media">
+                                                <img src="katalog/sliderbg/sliderItemImage/slider-05-6b193b326559e.webp" alt=""  loading="lazy" >
+                    </picture>
+                    </a>                                    </article>
+                            <article class="slide" aria-label="6 / 7">
+                    
+                    <a href="tr/dugun-albumu/standart-seri.html" class="block"  aria-label="6. görsel" >                    <picture class="slide-media">
+                                                <img src="katalog/sliderbg/sliderItemImage/slider-06-6b193b326ec5b.webp" alt=""  loading="lazy" >
+                    </picture>
+                    </a>                                    </article>
+                            <article class="slide" aria-label="7 / 7">
+                    
+                    <a href="tr/dugun-albumu/standart-seri.html" class="block"  aria-label="7. görsel" >                    <picture class="slide-media">
+                                                <img src="katalog/sliderbg/sliderItemImage/slider-07-6b193b3273141.webp" alt=""  loading="lazy" >
+                    </picture>
+                    </a>                                    </article>
                     </div>
                     <div class="slide-controls">
                 <button type="button" class="slide-arrow" @click="go(i - 1); hover || start()" aria-label="Önceki görsel"><svg class="shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
@@ -191,6 +203,10 @@
                                             <button type="button" :class="i === 0 && 'is-active'" @click="go(0); hover || start()" aria-label="1. görsel"></button>
                                             <button type="button" :class="i === 1 && 'is-active'" @click="go(1); hover || start()" aria-label="2. görsel"></button>
                                             <button type="button" :class="i === 2 && 'is-active'" @click="go(2); hover || start()" aria-label="3. görsel"></button>
+                                            <button type="button" :class="i === 3 && 'is-active'" @click="go(3); hover || start()" aria-label="4. görsel"></button>
+                                            <button type="button" :class="i === 4 && 'is-active'" @click="go(4); hover || start()" aria-label="5. görsel"></button>
+                                            <button type="button" :class="i === 5 && 'is-active'" @click="go(5); hover || start()" aria-label="6. görsel"></button>
+                                            <button type="button" :class="i === 6 && 'is-active'" @click="go(6); hover || start()" aria-label="7. görsel"></button>
                                     </div>
                 <button type="button" class="slide-arrow" @click="go(i + 1); hover || start()" aria-label="Sonraki görsel"><svg class="shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
 </button>
@@ -411,7 +427,7 @@
             <h2 class="colophon-title">Müşteri Hizmetleri</h2>
             <ul class="colophon-list">
                                     <li><a href="tr/iade-sartlari.html">İade ve Garanti Koşulları</a></li>
-                                                    <li><a href="tr/kvk-ve-gizlilik-politikası.html">KVKK ve Gizlilik Politikası</a></li>
+                                                    <li><a href="#">KVKK ve Gizlilik Politikası</a></li>
                                                     <li><a href="tr/odeme-ve-teslimat.html">3D Secure</a></li>
                                                     <li><a href="tr/mesafeli-satis-sozlesmesi.html">Mesafeli Satış Sözleşmesi</a></li>
                             </ul>
